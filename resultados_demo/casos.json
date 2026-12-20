@@ -1,0 +1,107 @@
+{
+  "muestra": {
+    "paso": "pi/2",
+    "n": 9,
+    "inicial": [
+      0,
+      1
+    ],
+    "recuento_pares": {
+      "recurrencia_estado": 6,
+      "colision_proyeccion": 6,
+      "observacion_distinta": 24
+    }
+  },
+  "colision": {
+    "indices": [
+      0,
+      2
+    ],
+    "estados": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "distancia_observada_cuadrada": 0,
+    "distancia_estado_cuadrada": 4,
+    "siguiente_posicion": [
+      1,
+      -1
+    ],
+    "clase": "colision_proyeccion"
+  },
+  "recurrencia_real": {
+    "indices": [
+      0,
+      4
+    ],
+    "estados": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "distancia_estado_cuadrada": 0,
+    "clase": "recurrencia_estado"
+  },
+  "control_muestreo": {
+    "paso": "2*pi",
+    "estados": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "recuento_pares": {
+      "recurrencia_estado": 6,
+      "colision_proyeccion": 0,
+      "observacion_distinta": 0
+    }
+  },
+  "control_equilibrio": {
+    "estados": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "recuento_pares": {
+      "recurrencia_estado": 6,
+      "colision_proyeccion": 0,
+      "observacion_distinta": 0
+    }
+  }
+}
