@@ -93,7 +93,7 @@ El programa produce `resultados/trayectoria.csv` y `resultados/casos.json`. Incl
 
 Este ejemplo emplea un oscilador convencional sin memoria no local. No demuestra histéresis, irreversibilidad, emergencia de memoria, inteligencia ni eficacia de un producto contra bucles. La igualdad depende de las variables elegidas, de la exactitud de las observaciones y del muestreo. No presupongo que conozco el estado completo de un sistema real.
 
-He escrito este ejemplo autocontenido con asistencia de IA y lo he probado localmente. No reproduce las campañas originales de SECU–AntiLoop, ni incluye su código, métricas o procedimientos reservados. No tiene revisión por pares ni validación científica externa.
+He probado este ejemplo autocontenido localmente. No reproduce las campañas originales de SECU–AntiLoop, ni incluye su código, métricas o procedimientos reservados. No tiene revisión por pares ni validación científica externa.
 
 **Contacto:** Johan Bedoya · [secu.quan@gmail.com](mailto:secu.quan@gmail.com)
 
